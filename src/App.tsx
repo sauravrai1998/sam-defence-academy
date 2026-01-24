@@ -152,7 +152,7 @@ function App() {
             <h2 className="sectionTitle">UPCOMING COURSES</h2>
             <div className="posterContainer">
               <img 
-                src="/images/offline-ssb-poster.jpg" 
+                src={`${import.meta.env.BASE_URL}images/offline-ssb-poster.jpg`}
                 alt="Offline SSB Batches - SAM Defence Academy" 
                 className="coursePoster"
               />
