@@ -5,12 +5,11 @@ import logo from './assets/logo.svg'
 function App() {
   // Carousel images - replace these paths with your actual image files
   const carouselImages = [
-    '/images/carousel-1.jpeg', // Young man with mustache in front of building
-    '/images/carousel-2.jpeg', // Group of students on track
-    '/images/carousel-3.jpeg', // Group with UTKARSH bibs
-    '/images/carousel-4.jpeg', // Man speaking with microphone
-    // '/images/carousel-5.jpeg',
-    '/images/carousel-6.jpeg',
+    `${import.meta.env.BASE_URL}images/carousel-1.jpeg`,
+    `${import.meta.env.BASE_URL}images/carousel-2.jpeg`,
+    `${import.meta.env.BASE_URL}images/carousel-3.jpeg`,
+    `${import.meta.env.BASE_URL}images/carousel-4.jpeg`,
+    `${import.meta.env.BASE_URL}images/carousel-6.jpeg`,
   ]
 
   const [currentSlide, setCurrentSlide] = useState(0)

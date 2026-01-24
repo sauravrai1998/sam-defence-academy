@@ -4,5 +4,5 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/sam-defence-academy/',
+  base: '/sam-defence-academy/', // for github pages deployment
 })
