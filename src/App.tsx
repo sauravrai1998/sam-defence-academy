@@ -44,8 +44,8 @@ function App() {
         <div className="container topBarInner">
           <div className="contactInfo">
             {/* <span>information@amastraining.com</span> */}
-            <a href="tel:+919784254336">(+91) 9784254336</a>
-            {/* <span>(+91) 9784254336 </span> */}
+            <a href="tel:+919257152129">(+91) 9257152129</a>
+            {/* <span>(+91) 9257152129 </span> */}
           </div>
         </div>
       </div>
@@ -354,7 +354,7 @@ function App() {
             <h3>Contact Info</h3>
             <ul className="footerContact">
               <li><strong>Address:</strong> PLOT A/A NEAR BISHNOI DHARAMSHALA, RATANADA, JODHPUR</li>
-              <li><strong>Call Us:</strong> (+91) 9784254336</li>
+              <li><strong>Call Us:</strong> (+91) 9257152129</li>
               {/* <li><strong>Email:</strong> information@amastraining.com</li> */}
             </ul>
           </div>
@@ -365,6 +365,18 @@ function App() {
           </div>
         </div>
       </footer>
+            {/* ✅ WhatsApp Floating Button */}
+            <a
+        href="https://wa.me/919257152129?text=Hello%20Sam%20Defence%20Academy%2C%20I%20would%20like%20to%20know%20more%20about%20your%20courses."
+        className="whatsappFloat"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp"
+      >
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="currentColor">
+          <path d="M16 3C9.38 3 4 8.38 4 15c0 2.64.86 5.08 2.32 7.06L4 29l7.12-2.28A11.9 11.9 0 0016 27c6.62 0 12-5.38 12-12S22.62 3 16 3z" />
+        </svg>
+      </a>
     </div>
   )
 }
