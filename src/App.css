@@ -845,3 +845,15 @@
 .whatsappFloat:hover {
   transform: scale(1.1);
 }
+.visitorCounter {
+  text-align: center;
+  margin: 12px 0;
+  font-size: 0.9rem;
+  color: #cfd6f0;
+}
+
+.visitorCounter span {
+  font-weight: 600;
+  color: #ffffff;
+}
+
